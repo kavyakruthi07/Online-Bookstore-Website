@@ -1,0 +1,64 @@
+/* Element Selector */
+body {
+    background-color: lavender;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+/* Element Selector */
+h2 {
+    color: darkblue;
+    text-align: center;
+}
+
+/* Navigation Styling */
+nav {
+    background-color: navy;
+    padding: 15px;
+    text-align: center;
+}
+
+/* Descendant Selector */
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 20px;
+    font-size: 18px;
+}
+
+/* Hover Selector */
+nav a:hover {
+    color: yellow;
+}
+
+/* Class Selector */
+.container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Element Selector */
+button {
+    background-color: purple;
+    color: white;
+    padding: 10px;
+    border: 2px solid black;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Hover Selector */
+button:hover {
+    background-color: deeppink;
+}
+
+/* Footer Styling */
+footer {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 30px;
+}
